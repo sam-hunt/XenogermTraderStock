@@ -27,8 +27,8 @@
 [h1]相容性[/h1]
 [list]
 [*]需要「生機」DLC
-[*]遊戲進行中新增安全
-[*]遊戲進行中移除也安全！
+[*]遊戲進行中可安全新增
+[*]遊戲進行中也可安全移除！
 [*]軌道[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2886375137]Gene Trader[/url]也會販售異種細胞
 [*]自動偵測其他模組新增的異種人
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801]VRE Android[/url]異種人刻意排除在外

@@ -8,7 +8,7 @@ Este mod añade xenogérmenes completos de xenotipos preestablecidos al inventar
 [hr][/hr]
 [h2]Comercio de xenogérmenes[/h2]
 [list]
-[*]Los comerciantes orbitales de productos exóticos y los asentamientos imperiales tienen xenogérmenes de xenotipos preestablecidos
+[*]Los comerciantes de productos exóticos y los asentamientos imperiales tienen xenogérmenes de xenotipos preestablecidos
 [*]Un xenogermen comprado otorga ese xenotipo a la persona, así que una ideoligión que lo prefiera la aceptará
 [*]Los xenotipos de línea germinal, como los diablillos, no se venden por defecto. Actívalos en los ajustes del mod para que una persona los lleve en su línea germinal y sus hijos hereden los genes
 [*]Los xenogérmenes caros son más raros por defecto. La regla se puede cambiar en los ajustes del mod

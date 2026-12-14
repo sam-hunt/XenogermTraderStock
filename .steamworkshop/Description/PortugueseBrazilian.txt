@@ -9,7 +9,7 @@ Este mod adiciona xenogerminadores completos de xenótipos predefinidos aos inve
 [h2]Comércio de Xenogerminadores[/h2]
 [list]
 [*]Comerciantes de produtos exóticos e assentamentos imperiais estocam xenogerminadores para xenótipos predefinidos
-[*]Um xenogerminador comprado dá à pessoa aquele xenótipo, e as ideologias que preferem esse xenótipo passam a aceitá-lo
+[*]Um xenogerminador comprado dá à pessoa aquele xenótipo, e as ideologias que preferem esse xenótipo passam a aceitar a pessoa
 [*]Os xenótipos de linha germinativa, como os diabretes, não são vendidos por padrão. Ative-os nas opções do mod para que a pessoa seja um membro nato, com filhos que herdam os genes
 [*]Os xenogerminadores caros são mais raros por padrão. A regra pode ser alterada nas opções do mod
 [*]Os xenótipos personalizados dos seus colonos iniciais também são vendidos
@@ -27,8 +27,8 @@ Os preços podem ser alterados nas opções do mod. Os padrões são:
 [h1]Compatibilidade[/h1]
 [list]
 [*]Requer o DLC Biotech
-[*]Seguro para adicionar no meio do jogo
-[*]Seguro para remover no meio do jogo!
+[*]Adicionar no meio do jogo é seguro
+[*]Remover no meio do jogo é seguro!
 [*]O comerciante orbital [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2886375137]Gene Trader[/url] também estocará xenogerminadores
 [*]Detecta automaticamente xenótipos adicionados por outros mods
 [*]Xenótipos do [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801]VRE Android[/url] são propositalmente excluídos

@@ -1,7 +1,7 @@
 Xénogermes des commerçants
 
 [h1]À propos[/h1]
-Dans RimWorld vanilla avec Biotech, les seuls moyens d'obtenir un xénotype prédéfini sont de recruter un personnage qui l'est déjà, ou de collecter tous les gènes pour assembler soi-même un xénogerme. Les commerçants ne vendent jamais les xénogermes que l'univers du jeu laisse pourtant supposer exister.
+Dans RimWorld vanilla avec Biotech, les seuls moyens d'obtenir un xénotype prédéfini sont de recruter un personnage qui l'est déjà, ou de collecter tous les gènes pour assembler soi-même un xénogerme. Les commerçants ne vendent jamais les xénogermes que l'univers du jeu affirme pourtant devoir exister.
 
 Ce mod ajoute des xénogermes complets pour les xénotypes prédéfinis aux stocks des commerçants, pour que vous puissiez profiter du système génétique dès le début plutôt que de passer toute la partie à traquer des gènes.
 
